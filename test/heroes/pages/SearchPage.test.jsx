@@ -1,6 +1,7 @@
 const { render, screen, fireEvent } = require("@testing-library/react");
 const { MemoryRouter } = require("react-router-dom");
 import { SearchPage } from "../../../src/heroes/pages/SearchPage";
+import {jest} from '@jest/globals'
 
 const mockedUseNavigate = jest.fn();
 
